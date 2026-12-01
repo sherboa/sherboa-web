@@ -31,7 +31,6 @@
 /************************************************************************************/
 
 
-
 html {
     font-family: var(--font-family);  /* Fuente de letra para todo el documento */
     font-size: 16px;  /* Tamaño de letra para todo el documento */
@@ -153,7 +152,6 @@ form {
 }
 
 
-
 /************************************************************************************/
 /* Cards en la pagina How It Works **************************************************/
 .product-container {
@@ -194,7 +192,9 @@ form {
 }
 
 .product-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-5px);  /* Efecto de elevación al pasar el mouse sobre la tarjeta del ejemplo */
+    box-shadow: 0 10px 25px -5px rgba(103, 232, 249, 0.25);  /* Agrega una sombra para dar profundidad a la tarjeta del ejemplo */
+    border-color: var(--border-accent);  /* Cambia el color del borde al pasar el mouse sobre la tarjeta del ejemplo */
 }
 
 .product-img {
@@ -205,7 +205,6 @@ form {
     height: auto;
 }
 /************************************************************************************/
-
 
 
 /************************************************************************************/
@@ -245,7 +244,6 @@ footer {
     object-fit: contain;  /* Ajusta la imagen para que se contenga dentro del contenedor sin distorsionarse */
 }
 /************************************************************************************/
-
 
 
 /************************************************************************************/
@@ -311,7 +309,6 @@ form fieldset {
     color: var(--text-dark);
 }
 /************************************************************************************/
-
 
 
 /************************************************************************************/
@@ -420,7 +417,6 @@ form fieldset {
 /************************************************************************************/
 
 
-
 /************************************************************************************/
 /* Estilos para los resultados de VMAF, PSNR y SSIM *********************************/
 #result {
@@ -464,9 +460,7 @@ form fieldset {
         opacity: 0.25;
     }
 }
-
 /************************************************************************************/
-
 
 
 /************************************************************************************/
